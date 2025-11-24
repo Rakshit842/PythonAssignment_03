@@ -1,7 +1,7 @@
 # PythonAssignment_03
 
 
-Answer 1:-
+# Answer 1:-
 Method Overriding occurs in the context of inheritance and involves two classes: a parent class and a child class. Its primary goal is to change or specialize the implementation of a method that is inherited from the parent.
 Scope: It requires two classes connected by inheritance.
 Definition: The method in the child class must have the exact same name and signature (same number and type of parameters) as the method in the parent class.
@@ -27,15 +27,15 @@ class Dog(Animal):
         # Specialized implementation for Dog
         return "Woof! Woof!"
 
-# Create instances
+- Create instances
 generic_animal = Animal()
 my_dog = Dog()
 
 print(f"Animal: {generic_animal.speak()}")
 print(f"Dog: {my_dog.speak()}")
-# Output:
-# Animal: The animal makes a generic sound.
-# Dog: Woof! Woof!
+- Output:
+- Animal: The animal makes a generic sound.
+- Dog: Woof! Woof!
 
 Method Overloading:
 class Calculator:
@@ -48,23 +48,23 @@ class Calculator:
             # Case 2: Only two arguments provided
             return a + b
 
-# Create instance
+- Create instance
 calc = Calculator()
 
-# Call 1: Two arguments (simulates one 'add' method)
+- Call 1: Two arguments (simulates one 'add' method)
 result_two = calc.add(5, 10)
 
-# Call 2: Three arguments (simulates another 'add' method)
+- Call 2: Three arguments (simulates another 'add' method)
 result_three = calc.add(5, 10, 15)
 
 print(f"Result with two numbers: {result_two}")
 print(f"Result with three numbers: {result_three}")
-# Output:
-# Result with two numbers: 15
-# Result with three numbers: 30
+- Output:
+- Result with two numbers: 15
+- Result with three numbers: 30
 
 
-Answer 2:-
+# Answer 2:-
 Role of the Constructor (__init__)
 The primary role of the __init__ method is object initialization. When you create a new instance of a class, the following two steps happen:
 Creation: The special method __new__ is called to allocate memory and create the object (instance) itself.
@@ -85,17 +85,17 @@ Role: Initializes instance attributes with values passed during object creation.
 
 Example:-
 class Car:
-    # This single __init__ method acts as both parameterized and default
+    - This single __init__ method acts as both parameterized and default
     def __init__(self, brand="Generic", color="White"):
         self.brand = brand
         self.color = color
         print(f"A new {self.color} {self.brand} has been initialized.")
 
-# --- 1. Parameterized Constructor Usage ---
-# Providing arguments sets the specific state
+- --- 1. Parameterized Constructor Usage ---
+- Providing arguments sets the specific state
 car1 = Car("Toyota", "Red") 
 
-# --- 2. Default Constructor Usage ---
-# Not providing arguments uses the default values defined in __init__
+- --- 2. Default Constructor Usage ---
+- Not providing arguments uses the default values defined in __init__
 car2 = Car() 
 car3 = Car(brand="Ford") # Only override the brand, use default color
