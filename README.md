@@ -15,53 +15,7 @@ Goal: To perform different operations using the same method name, depending on t
 Python Support: Python does not directly support method overloading in the traditional sense. It is typically simulated using techniques like default arguments or variable arguments (*args, **kwargs) within a single method definition to handle various argument counts.
 
 Example:-
-Method Overriding:
-class Animal:
-    def speak(self):
-        # Base implementation
-        return "The animal makes a generic sound."
-
-class Dog(Animal):
-    # Method overriding: same name, same signature as in Animal
-    def speak(self):
-        # Specialized implementation for Dog
-        return "Woof! Woof!"
-
-- Create instances
-generic_animal = Animal()
-my_dog = Dog()
-
-print(f"Animal: {generic_animal.speak()}")
-print(f"Dog: {my_dog.speak()}")
-- Output:
-- Animal: The animal makes a generic sound.
-- Dog: Woof! Woof!
-
-Method Overloading:
-class Calculator:
-    # A single method 'add' handles 2 or 3 arguments
-    def add(self, a, b, c=None):
-        if c is not None:
-            # Case 1: Three arguments provided
-            return a + b + c
-        else:
-            # Case 2: Only two arguments provided
-            return a + b
-
-- Create instance
-calc = Calculator()
-
-- Call 1: Two arguments (simulates one 'add' method)
-result_two = calc.add(5, 10)
-
-- Call 2: Three arguments (simulates another 'add' method)
-result_three = calc.add(5, 10, 15)
-
-print(f"Result with two numbers: {result_two}")
-print(f"Result with three numbers: {result_three}")
-- Output:
-- Result with two numbers: 15
-- Result with three numbers: 30
+    Attached in file 
 
 
 # Answer 2:-
@@ -84,18 +38,4 @@ A parameterized constructor accepts one or more arguments (in addition to self).
 Role: Initializes instance attributes with values passed during object creation.
 
 Example:-
-class Car:
-    - This single __init__ method acts as both parameterized and default
-    def __init__(self, brand="Generic", color="White"):
-        self.brand = brand
-        self.color = color
-        print(f"A new {self.color} {self.brand} has been initialized.")
-
-- --- 1. Parameterized Constructor Usage ---
-- Providing arguments sets the specific state
-car1 = Car("Toyota", "Red") 
-
-- --- 2. Default Constructor Usage ---
-- Not providing arguments uses the default values defined in __init__
-car2 = Car() 
-car3 = Car(brand="Ford") # Only override the brand, use default color
+    Attached in file
